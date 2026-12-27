@@ -35,7 +35,7 @@ AI 캠퍼스 팀 프로젝트 (3인). 고양이 캐릭터 "냥이"와 함께 주
   - 커뮤니티 글 판별에 머신러닝 1차 필터 추가, 배지 · 보상 기능, 화면 개편
   - 챗봇 성능 측정 스크립트, 테스트 케이스 문서, 트러블슈팅 문서 작성
 
-### 2. HBM 기술 인텔리전스 대시보드 — [`HBM-Technology-Intelligence-Dashboard`](https://github.com/AI-Campus-1st/HBM-Technology-Intelligence-Dashboard)
+### 2. HBM 기술 인텔리전스 대시보드 — [`HBM-Technology-Intelligence-Dashboard`](https://github.com/DoyoonHan/HBM-Technology-Intelligence-Dashboard)
 
 AI 캠퍼스 중간 프로젝트 (2인 1조, 7일). 3년 치 반도체 뉴스 7,177건과 SK하이닉스 · 삼성전자 DART 공시를 함께 분석해 HBM 경쟁 구도를 보여주는 애널리스트용 대시보드입니다.
 
@@ -47,7 +47,7 @@ AI 캠퍼스 중간 프로젝트 (2인 1조, 7일). 3년 치 반도체 뉴스 7,
   - 공시 Q&A(RAG) 화면: 답변과 근거 공시 카드(DART 링크 · 발췌), 답할 수 없는 질문은 거절 표시
   - 팀원과 함께 통합 스키마, 요약 화면, 분석 리포트 작성
 
-### 3. 카페 상권 분석 대시보드 — [`mini_project_2`](https://github.com/AI-Campus-1st/mini_project_2)
+### 3. 카페 상권 분석 대시보드 — [`mini_project_2`](https://github.com/DoyoonHan/mini_project_2)
 
 AI 캠퍼스 미니 프로젝트 (개인). 서울시 카페 · 거주인구 · 생활인구 데이터로 카페 출점 후보 지역을 고르는 대시보드입니다.
 
@@ -58,7 +58,7 @@ AI 캠퍼스 미니 프로젝트 (개인). 서울시 카페 · 거주인구 · �
   - 카페당 생활인구, 월별 생활인구, 주말 집중도, 활동 비율 등 지표 화면
   - 지표를 합친 우선순위 점수로 출점 후보를 정하고, 검증 결과를 리포트로 정리
 
-### 4. 간단 레시피 추천기 (프론트엔드) — [`doyoon-recipe-frontend`](https://github.com/AI-Campus-1st/doyoon-recipe-frontend)
+### 4. 간단 레시피 추천기 (프론트엔드) — [`doyoon-recipe-frontend`](https://github.com/DoyoonHan/doyoon-recipe-frontend)
 
 가진 재료를 등록하면 만들 수 있는 레시피를 추천해 주는 웹 앱의 프론트엔드입니다.
 
@@ -89,8 +89,8 @@ AI 캠퍼스 미니 프로젝트 (개인). 서울시 카페 · 거주인구 · �
 
 | 저장소 | 내용 | 기술 |
 |---|---|---|
-| [`TIL-DoyoonHan`](https://github.com/AI-Campus-1st/TIL-DoyoonHan) | AI 캠퍼스 매일 학습 기록(Today I Learned)과 과제. 자료구조, OOP, 파일 입출력, 오목 · 가위바위보 · 게시판 등 미니 프로그램 | Python, Jupyter Notebook |
-| [`st_doyoon`](https://github.com/AI-Campus-1st/st_doyoon) | Streamlit 실습. 가상 주식 데이터를 DB에 저장해 보여주는 앱, 컴포넌트 · 페이지 · 상태 관리를 나눈 멀티 페이지 앱 | Python, Streamlit |
+| [`TIL-DoyoonHan`](https://github.com/DoyoonHan/TIL-DoyoonHan) | AI 캠퍼스 매일 학습 기록(Today I Learned)과 과제. 자료구조, OOP, 파일 입출력, 오목 · 가위바위보 · 게시판 등 미니 프로그램 | Python, Jupyter Notebook |
+| [`st_doyoon`](https://github.com/DoyoonHan/st_doyoon) | Streamlit 실습. 가상 주식 데이터를 DB에 저장해 보여주는 앱, 컴포넌트 · 페이지 · 상태 관리를 나눈 멀티 페이지 앱 | Python, Streamlit |
 | [`calc_project`](https://github.com/DoyoonHan/calc_project) | 사칙연산과 제곱 기능이 있는 계산기. 팀원과 함께 Git 협업(브랜치 · 머지)과 GitHub Actions를 연습 | Python, GitHub Actions |
 | [`cpp-trial`](https://github.com/DoyoonHan/cpp-trial) | C++ 기초 학습. 자료형 · 형변환 · 연산자 우선순위 · 네임스페이스(2장), 포인터 · 배열 · 동적 메모리(`new`/`delete`) · 함수 · 문자열(3장) | C++, Visual Studio |
 | [`web1`](https://github.com/DoyoonHan/web1) | HTML · CSS 기초 연습. 박스 모델, 그리드 레이아웃, 미디어 쿼리 | HTML, CSS |
