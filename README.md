@@ -4,7 +4,6 @@ GitHub에 올린 프로젝트를 한곳에 모은 포트폴리오입니다.
 AI 캠퍼스에서 진행한 팀 · 개인 프로젝트(풀스택 웹 서비스, RAG 챗봇, 데이터 대시보드)와 개인 프로젝트, 학습 기록을 정리했습니다.
 
 - GitHub: [@DoyoonHan](https://github.com/DoyoonHan)
-- AI 캠퍼스 조직: [AI-Campus-1st](https://github.com/AI-Campus-1st)
 
 ## 기술 스택
 
